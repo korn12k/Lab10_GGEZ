@@ -1,2 +1,2 @@
-# NAME:
-# STUDENT ID:
+# NAME: นายณัฐกรณ์ ลุงแดง
+# STUDENT ID: 690610752
